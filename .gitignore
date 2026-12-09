@@ -40,3 +40,6 @@ dist-ssr
 .env.*
 .env
 backend/.env
+
+# Vite cache
+.vite/
